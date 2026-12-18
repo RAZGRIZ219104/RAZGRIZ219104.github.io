@@ -1,0 +1,273 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Awards",
+        "title_short_nav": "Achievements",
+        "title_long_prefix": "Here are my",
+        "title_long": "Career {{Achievements}}"
+      },
+      "es": {
+        "title_short": "Logros",
+        "title_short_nav": "Logros",
+        "title_long_prefix": "Aquí están mis",
+        "title_long": "{{Logros}} Profesionales"
+      },
+      "fr": {
+        "title_short": "Réalis",
+        "title_short_nav": "Réalisations",
+        "title_long_prefix": "Voici",
+        "title_long": "Mes {{Réalisations}}"
+      }
+    }
+  },
+
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleCards",
+      "locales": {
+        "en": { "title": "Certifications" },
+        "es": { "title": "Certificaciones" },
+        "fr": { "title": "Certifications" }
+      },
+      "settings": {
+        "order_items_by": "date",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-table-columns",
+          "faIconColors": { "bg": "#4B8BBE", "fill": "#FFF" },
+          "date": { "year": 2015, "month": 7 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "{{Website}} Design Excellence",
+              "text": "Awarded for outstanding creativity and execution in website design projects."
+            },
+            "es": {
+              "text": "Premiado por creatividad y ejecución sobresalientes en proyectos de diseño web."
+            },
+            "fr": {
+              "text": "Récompensé pour la créativité et l'exécution exceptionnelles dans des projets de conception de sites Web."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-mobile-screen-button",
+          "faIconColors": { "bg": "#007ACC", "fill": "#FFF" },
+          "date": { "year": 2024, "month": 5 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "{{App}} Innovation Certificate",
+              "text": "Certified for developing innovative and creative mobile applications."
+            },
+            "es": {
+              "text": "Certificado por el desarrollo de aplicaciones móviles innovadoras y creativas."
+            },
+            "fr": {
+              "text": "Certifié pour le développement d'applications mobiles innovantes et créatives."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": { "bg": "#47A248", "fill": "#FFF" },
+          "date": { "year": 2015, "month": 3 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "{{Database}} Management Specialist",
+              "text": "Recognized for effective and efficient data management solutions."
+            },
+            "es": {
+              "text": "Reconocido por soluciones de gestión de datos efectivas y eficientes."
+            },
+            "fr": {
+              "text": "Reconnu pour des solutions de gestion de données efficaces et efficientes."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-window-restore",
+          "faIconColors": { "bg": "#F48024", "fill": "#FFF" },
+          "date": { "year": 2015, "month": 8 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "{{REST}} API Developer",
+              "text": "Certified for building robust and scalable API services."
+            },
+            "es": {
+              "text": "Certificado por la creación de servicios API robustos y escalables."
+            },
+            "fr": {
+              "text": "Certifié pour la création de services API robustes et évolutifs."
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-solid fa-lock",
+          "faIconColors": { "bg": "#222", "fill": "#FFF" },
+          "date": { "year": 2018, "month": 1 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "Information {{Security}} Advocate",
+              "text": "Awarded for commitment to best practices in information security."
+            },
+            "es": {
+              "text": "Premiado por el compromiso con las mejores prácticas en seguridad de la información."
+            },
+            "fr": {
+              "text": "Récompensé pour l'engagement envers les meilleures pratiques en sécurité de l'information."
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-solid fa-cube",
+          "faIconColors": { "bg": "#8A63D2", "fill": "#FFF" },
+          "date": { "year": 2020, "month": 3 },
+          "link": { "href": "", "tooltipString": "" },
+          "locales": {
+            "en": {
+              "title": "{{Blockchain}} Solution Architect",
+              "text": "Recognized for empowering trust and transparency through decentralized technology."
+            },
+            "es": {
+              "text": "Reconocido por fomentar la confianza y la transparencia mediante tecnología descentralizada."
+            },
+            "fr": {
+              "text": "Reconnu pour avoir favorisé la confiance et la transparence grâce à la technologie décentralisée."
+            }
+          }
+        },
+        {
+          "id": 7,
+          "img": "",
+          "faIcon": "fa-solid fa-bolt",
+          "faIconColors": { "bg": "#F9D923", "fill": "#222" },
+          "date": { "year": 2022, "month": 11 },
+          "link": { "href": "", "tooltipString": "See award on CodinGame" },
+          "locales": {
+            "en": {
+              "title": "{{Speed Legend}} Developer",
+              "text": "Awarded by CodinGame for exceptional coding speed and accuracy in competitive programming challenges, demonstrating elite problem-solving skills under time pressure."
+            },
+            "es": {
+              "text": "Otorgado por CodinGame por velocidad y precisión excepcionales en desafíos de programación competitiva, demostrando habilidades de resolución de problemas de élite bajo presión de tiempo."
+            },
+            "fr": {
+              "text": "Décerné par CodinGame pour une vitesse et une précision exceptionnelles lors de défis de programmation compétitive, démontrant des compétences de résolution de problèmes de haut niveau sous pression temporelle."
+            }
+          }
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "component": "ArticleThread",
+      "locales": {
+        "en": { "title": "Awards" },
+        "es": { "title": "Premios" },
+        "fr": { "title": "Récompenses" }
+      },
+      "settings": {
+        "max_rows_collapse_threshold": 4,
+        "order_items_by": "date",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "date": { "year": 2024, "month": 4 },
+          "preview": {
+            "links": [
+              {
+                "href": "https://medium.com/@solar_org/solar-shines-at-tokyo-teamz-web3-ai-summit-a9cf7624e4b5",
+                "tooltipString": "open_website",
+                "faIcon": "fa-brands fa-medium"
+              }
+            ],
+            "screenshots": [
+              "images/pictures/awards-dokdosh-1.jpg",
+              "images/pictures/awards-dokdosh-2.jpg",
+              "images/pictures/awards-dokdosh-3.jpg",
+              "images/pictures/awards-dokdosh-4.jpg",
+              "images/pictures/awards-dokdosh-5.jpg",
+              "images/pictures/awards-dokdosh-6.jpg",
+              "images/pictures/awards-dokdosh-7.jpg",
+              "images/pictures/awards-dokdosh-8.jpg",
+              "images/pictures/awards-dokdosh-9.jpg",
+              "images/pictures/awards-dokdosh-10.jpg",
+              "images/pictures/awards-dokdosh-11.jpg",
+              "images/pictures/awards-dokdosh-12.jpg",
+              "images/pictures/awards-dokdosh-13.jpg",
+              "images/pictures/awards-dokdosh-14.jpg",
+              "images/pictures/awards-dokdosh-15.jpg",
+              "images/pictures/awards-dokdosh-16.jpg",
+              "images/pictures/awards-dokdosh-17.jpg",
+              "images/pictures/awards-dokdosh-18.jpg",
+              "images/pictures/awards-dokdosh-19.jpg"
+            ],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{Recognition of Sponsors and Partners}} – TEAMZ Summit",
+              "province": "Tokyo",
+              "country": "Japan",
+              "institution": "TEAMZ Web3/AI Summit",
+              "text": "Recognized as a key contributor for my active participation in the TEAMZ Web3/AI Summit 2024, where I collaborated with industry leaders to advance blockchain and AI integration. I received a certificate of appreciation for my role in fostering innovation and cross-industry partnerships during the event.",
+              "list": [
+                "Facilitated workshops on decentralized application development",
+                "Organized networking sessions connecting startups and investors",
+                "Contributed to panel discussions on the future of Web3 technologies"
+              ]
+            }
+          }
+        },
+        {
+          "id": 2,
+          "date": { "year": 2025, "month": 3 },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": "https://www.youtube.com/watch?v=fHc9lihp7JU"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Participation}} - Web3 Amsterdam",
+              "province": "North Holland",
+              "country": "Netherlands",
+              "institution": "Web3 Amsterdam",
+              "text": "Attended Web3 Amsterdam 2025, where I engaged with global leaders in blockchain technology, participated in hands-on workshops, and contributed to discussions on decentralized finance and digital identity. The experience provided valuable insights into emerging trends and fostered meaningful connections within the Web3 community.",
+              "list": [
+                "Participated in expert-led workshops on smart contract development",
+                "Networked with innovators, investors, and project teams from across Europe",
+                "Explored the latest advancements in decentralized applications and protocols"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Portfolio",
+        "title_short_nav": "Portfolio",
+        "title_long_prefix": "Take a look at",
+        "title_long": "My {{Portfolio}}"
+      },
+      "es": {
+        "title_short": "Portafolio",
+        "title_short_nav": "Portafolio",
+        "title_long_prefix": "Explora",
+        "title_long": "Mi {{Portafolio}}"
+      },
+      "fr": {
+        "title_short": "Portfolio",
+        "title_short_nav": "Portfolio",
+        "title_long_prefix": "Découvrez",
+        "title_long": "Mon {{Portfolio}}"
+      }
+    }
+  },
+
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticlePortfolio",
+      "locales": {
+        "en": {
+          "category_all": "All",
+          "category_apps": "Apps",
+          "category_web": "Web",
+          "category_utilities": "Utilities"
+        },
+        "es": {
+          "category_all": "Todo",
+          "category_apps": "Apps",
+          "category_web": "Web",
+          "category_utilities": "Utilidades"
+        },
+        "fr": {
+          "category_all": "Tout",
+          "category_apps": "Apps",
+          "category_web": "Web",
+          "category_utilities": "Utilitaires"
+        }
+      },
+      "settings": {
+        "categorize_by": ["category_apps", "category_web", "category_utilities"],
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "categoryId": "category_apps",
+          "img": "images/pictures/portfolio-project-tymt.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [
+              { "href": "https://github.com/solarenterprises/tymt-launcher-client-tauri", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github" }
+            ],
+            "screenshots": [
+              "images/pictures/screenshot-tymt-1.png",
+              "images/pictures/screenshot-tymt-2.png",
+              "images/pictures/screenshot-tymt-3.png",
+              "images/pictures/screenshot-tymt-4.png",
+              "images/pictures/screenshot-tymt-5.png",
+              "images/pictures/screenshot-tymt-6.png",
+              "images/pictures/screenshot-tymt-7.png",
+              "images/pictures/screenshot-tymt-8.png",
+              "images/pictures/screenshot-tymt-9.png",
+              "images/pictures/screenshot-tymt-10.png",
+              "images/pictures/screenshot-tymt-11.png",
+              "images/pictures/screenshot-tymt-12.png",
+              "images/pictures/screenshot-tymt-13.png",
+              "images/pictures/screenshot-tymt-14.png",
+              "images/pictures/screenshot-tymt-15.png",
+              "images/pictures/screenshot-tymt-16.png",
+              "images/pictures/screenshot-tymt-17.png",
+              "images/pictures/screenshot-tymt-18.png",
+              "images/pictures/screenshot-tymt-19.png",
+              "images/pictures/screenshot-tymt-20.png",
+              "images/pictures/screenshot-tymt-21.png"
+            ],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": "https://www.youtube.com/watch?v=Q6KL6rrbmNg"
+          },
+          "locales": {
+            "en": {
+              "title": "tymt",
+              "text": "<b>tymt&trade;</b> is a multi-chain game launcher and an environment for creating and publishing games.",
+              "tags": ["tauri", "mui", "nestjs", "redis", "api"]
+            }
+          }
+        },
+        {
+          "id": 2,
+          "categoryId": "category_web",
+          "img": "images/pictures/portfolio-project-tymt.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://tymt.com", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": "https://www.youtube.com/watch?v=Q6KL6rrbmNg"
+          },
+          "locales": {
+            "en": {
+              "title": "tymt Website",
+              "text": "<b>tymt&trade;</b> is a gaming environment, built using the Solar Core blockchain, enabling a new world of game economy - empowering developers, publishers, and gamers!.",
+              "tags": ["react", "bootstrap"]
+            }
+          }
+        },
+        {
+          "id": 3,
+          "categoryId": "category_apps",
+          "img": "images/pictures/portfolio-project-solarcard-2.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [
+              { "href": "https://ionic.solarcard.app", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" },
+              {
+                "href": "https://play.google.com/store/apps/details?id=app.solarcard.ionic&pli=1",
+                "tooltipString": "see_on_google_play",
+                "faIcon": "fa-brands fa-google-play"
+              }
+            ],
+            "screenshots": [
+              "images/pictures/screenshot-solarcard-1.png",
+              "images/pictures/screenshot-solarcard-2.png",
+              "images/pictures/screenshot-solarcard-3.png"
+            ],
+            "screenshotsAspectRatio": "9:16",
+            "youtubeVideo": "https://www.youtube.com/watch?v=TjjPesMEqro"
+          },
+          "locales": {
+            "en": {
+              "title": "Solar Card",
+              "text": "Experience seamless digital payments with crypto-friendly debit cards and IBAN accounts, secured by robust, challenge-free production.",
+              "tags": ["ionic", "api"]
+            }
+          }
+        },
+        {
+          "id": 4,
+          "categoryId": "category_web",
+          "img": "images/pictures/portfolio-project-solarcard.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://solarcard.app/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "9:16",
+            "youtubeVideo": "https://www.youtube.com/watch?v=TjjPesMEqro"
+          },
+          "locales": {
+            "en": {
+              "title": "Solar Card Website",
+              "text": "A one-of-a-kind, crypto-friendly debit card. Instantly convert crypto to fiat and spend (almost) anywhere!",
+              "tags": ["react"]
+            }
+          }
+        },
+        {
+          "id": 5,
+          "categoryId": "category_apps",
+          "img": "images/pictures/portfolio-project-brightervpn.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [
+              { "href": "https://testflight.apple.com/join/6RepjN6N", "tooltipString": "see_on_app_store", "faIcon": "fa-brands fa-apple" },
+              {
+                "href": "https://play.google.com/store/apps/details?id=com.brighter.vpn.app",
+                "tooltipString": "see_on_google_play",
+                "faIcon": "fa-brands fa-google-play"
+              }
+            ],
+            "screenshots": [
+              "images/pictures/screenshot-brightervpn-1.png",
+              "images/pictures/screenshot-brightervpn-2.png",
+              "images/pictures/screenshot-brightervpn-3.png",
+              "images/pictures/screenshot-brightervpn-4.png",
+              "images/pictures/screenshot-brightervpn-5.png"
+            ],
+            "screenshotsAspectRatio": "9:16",
+            "youtubeVideo": "https://www.youtube.com/watch?v=JNsUby3esYk"
+          },
+          "locales": {
+            "en": {
+              "title": "BrighterVPN",
+              "text": "BrighterVPN combines top-tier security and privacy with optional crypto payments for enhanced anonymity.",
+              "tags": ["React Native"]
+            }
+          }
+        },
+        {
+          "id": 6,
+          "categoryId": "category_web",
+          "img": "images/pictures/portfolio-project-brightervpn.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://brightervpn.com/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [
+              "images/pictures/screenshot-brightervpn-6.png",
+              "images/pictures/screenshot-brightervpn-7.png",
+              "images/pictures/screenshot-brightervpn-8.png",
+              "images/pictures/screenshot-brightervpn-9.png",
+              "images/pictures/screenshot-brightervpn-10.png"
+            ],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": "https://www.youtube.com/watch?v=JNsUby3esYk"
+          },
+          "locales": {
+            "en": {
+              "title": "BrighterVPN Website",
+              "text": "BrighterVPN is the crypto-first VPN, offering borderless access to internet resources, decentralised payments, enhanced with online anonymity.",
+              "tags": ["React", "Tailwind"]
+            }
+          }
+        },
+        {
+          "id": 7,
+          "categoryId": "category_apps",
+          "img": "images/pictures/portfolio-project-solarwallet.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [
+              { "href": "https://github.com/solar-network/desktop-wallet", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github" },
+              { "href": "https://solar.org/wallets", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }
+            ],
+            "screenshots": [
+              "images/pictures/screenshot-solarwallet-1.png",
+              "images/pictures/screenshot-solarwallet-2.png",
+              "images/pictures/screenshot-solarwallet-3.png",
+              "images/pictures/screenshot-solarwallet-4.png",
+              "images/pictures/screenshot-solarwallet-5.png",
+              "images/pictures/screenshot-solarwallet-6.png"
+            ],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": "https://www.youtube.com/watch?v=W4qAOb50Pcw"
+          },
+          "locales": {
+            "en": {
+              "title": "Solar Desktop Wallet",
+              "text": "A secure and intuitive desktop wallet designed to manage your SXP holdings and participate in governance. It supports voting for block producers, registering as a block producer, managing multiple wallets under one account, signing messages, and adding a second signature to your wallet.",
+              "tags": ["Electron", "Vue"]
+            }
+          }
+        },
+        {
+          "id": 8,
+          "categoryId": "category_apps",
+          "img": "images/pictures/portfolio-project-solarmobile.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [
+              { "href": "https://testflight.apple.com/join/bwSpe2P9", "tooltipString": "see_on_app_store", "faIcon": "fa-brands fa-apple" },
+              {
+                "href": "https://play.google.com/store/apps/details?id=com.solarwallet&pcampaignid=web_share",
+                "tooltipString": "see_on_google_play",
+                "faIcon": "fa-brands fa-google-play"
+              }
+            ],
+            "screenshots": [
+              "images/pictures/screenshot-solarmobile-1.png",
+              "images/pictures/screenshot-solarmobile-2.png",
+              "images/pictures/screenshot-solarmobile-3.png",
+              "images/pictures/screenshot-solarmobile-4.png",
+              "images/pictures/screenshot-solarmobile-5.png"
+            ],
+            "screenshotsAspectRatio": "9:16",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Solar Mobile Wallet",
+              "text": "The Solar Mobile Wallet provides an easy-to-use interface to both safely and securely manage your crypto, view your transaction history and account balances. With each new release, further improvements and new features will be added.",
+              "tags": ["React Native"]
+            }
+          }
+        },
+        {
+          "id": 9,
+          "categoryId": "category_web",
+          "img": "images/pictures/timeline-place-dokdosh.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://dokdosh.vercel.app", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": "https://www.youtube.com/watch?v=N8Sgk4-Vgak"
+          },
+          "locales": {
+            "en": {
+              "title": "Dokdosh Website",
+              "text": "Dokdosh mission is to empower global users with Blockchain-enabled products in Finance, Gaming, and E-commerce. Built on the Solar Blockchain, we collaborate with partners to create a user-friendly ecosystem.",
+              "tags": ["NextJS"]
+            }
+          }
+        },
+        {
+          "id": 10,
+          "categoryId": "category_web",
+          "img": "images/pictures/portfolio-project-solarorg.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://solar.org", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": "https://www.youtube.com/watch?v=UdJpPamvWww"
+          },
+          "locales": {
+            "en": {
+              "title": "Solar Foundation Website",
+              "text": "The Solar Blockchain Foundation is a non-profit organisation dedicated to supporting the Solar blockchain, the SXP utility coin, and related technologies.",
+              "tags": ["NextJS"]
+            }
+          }
+        },
+        {
+          "id": 11,
+          "categoryId": "category_utilities",
+          "img": "images/pictures/timeline-place-lhqv.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "LHQV ICO",
+              "text": "LHQV ICO is an Initial Coin Offering focused on launching an IP token that leverages blockchain to enable secure, transparent, and decentralized management, licensing, and monetization of intellectual property assets.",
+              "tags": ["solidity", "defi"]
+            }
+          }
+        },
+        {
+          "id": 12,
+          "categoryId": "category_web",
+          "img": "images/pictures/portfolio-project-hopeandkindess.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://hopeandkindness.com/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Hope & Kindness AI/Blockchain Platform",
+              "text": "Hope & Kindness aims to address the lack of incentive for altruism in society by creating a system that rewards and tracks acts of kindness.",
+              "tags": ["solidity", "ai", "nlp"]
+            }
+          }
+        },
+        {
+          "id": 13,
+          "categoryId": "category_web",
+          "img": "images/pictures/timeline-place-otsea.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://www.otsea.io/en", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "OTSea OTC Trading Platform",
+              "text": "OTSea is a leading OTC trading platform on web3 that provides users with a reliable and user friendly solution for trading crypto assets peer-to-peer.",
+              "tags": ["Solidity", "DeFi"]
+            }
+          }
+        },
+        {
+          "id": 14,
+          "categoryId": "category_web",
+          "img": "images/pictures/timeline-place-solidx.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://solidx.tech/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "SolidX Lending Protocol",
+              "text": "SolidX is a blockchain technology company known for developing enterprise-grade solutions, particularly in identity management and digital asset trading.",
+              "tags": ["Solidity", "DeFi"]
+            }
+          }
+        },
+        {
+          "id": 15,
+          "categoryId": "category_web",
+          "img": "images/pictures/timeline-place-wrappedplatform.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://wrappedplatform.com/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "WrappedPlatform NFT Marketplace",
+              "text": "A wrapped platform enables cross-chain transfer of digital assets by issuing tokens backed by locked originals, enhancing liquidity and interoperability.",
+              "tags": ["solidity", "nft", "marketplace"]
+            }
+          }
+        },
+        {
+          "id": 16,
+          "categoryId": "category_web",
+          "img": "images/pictures/timeline-place-payrlink.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "preview": {
+            "links": [{ "href": "https://cryptototem.com/payrlink-payr/", "tooltipString": "open_website", "faIcon": "fa-solid fa-link" }],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Payrlink Trading Platform",
+              "text": "PayrLinks is a decentralized application powered by Blockchain technology that works as a decentralized third-party arbitrates transactions in a private manner from very simple and highly complex ones.",
+              "tags": ["Solidity"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

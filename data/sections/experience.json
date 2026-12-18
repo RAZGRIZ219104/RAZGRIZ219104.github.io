@@ -1,0 +1,312 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Experience",
+        "title_short_nav": "Experience",
+        "title_long_prefix": "Summary of my",
+        "title_long": "{{Work}} Experience"
+      },
+      "es": {
+        "title_short": "Experiencia",
+        "title_short_nav": "Experiencia",
+        "title_long_prefix": "Resumen de mi",
+        "title_long": "Experiencia {{Laboral}}"
+      },
+      "fr": {
+        "title_short": "Expérience",
+        "title_short_nav": "Expérience",
+        "title_long_prefix": "Résumé de mon",
+        "title_long": "Parcours {{Professionel}}"
+      }
+    }
+  },
+
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleTimeline",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "dateStart"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "images/pictures/timeline-place-bestwestern.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2019, "month": 4 },
+          "dateEnd": { "year": 2020, "month": 3 },
+          "locales": {
+            "en": {
+              "title": "{{IT Support}} Specialist",
+              "province": "Pampanga",
+              "country": "Philippines",
+              "institution": "Best Western Plus Metro Clark",
+              "text": "",
+              "list": [
+                "Provided technical support for over 120 end-users across 8 hotel departments, maintaining a 98% user satisfaction rate",
+                "Installed, configured, and maintained 150+ workstations, printers, and POS terminals, reducing system downtime by 30%",
+                "Managed user accounts and access controls for 120 staff, ensuring compliance with security protocols",
+                "Resolved an average of 25 technical support tickets per week, achieving a first-time resolution rate of 92%",
+                "Coordinated with 5+ vendors for equipment procurement, upgrades, and warranty services",
+                "Assisted in the implementation of a new hotel management system, improving check-in/check-out efficiency by 20%",
+                "Performed weekly system backups and quarterly disaster recovery drills, ensuring 100% data integrity",
+                "Conducted IT training sessions for 60+ staff members, increasing cybersecurity awareness and reducing incidents by 40%"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "images/pictures/timeline-place-payrlink.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2020, "month": 6 },
+          "dateEnd": { "year": 2020, "month": 12 },
+          "locales": {
+            "en": {
+              "title": "{{Smart Contract}} Developer",
+              "province": "",
+              "country": "UAE",
+              "institution": "Payrlink",
+              "text": "Trading Platform",
+              "list": [
+                "Launched the PAYR ERC20 token on the Ethereum Mainnet, successfully achieving the soft cap target of $150,000",
+                "Completed the Initial Exchange Offering (IEO), securing funding and enhancing the project's visibility within the cryptocurrency market",
+                "Developed, audited, and deployed 4 smart contracts using Solidity, Truffle, and Ganache "
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "images/pictures/timeline-place-wrappedplatform.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2021, "month": 2 },
+          "dateEnd": { "year": 2021, "month": 12 },
+          "locales": {
+            "en": {
+              "title": "{{Web3 Full Stack}} Developer",
+              "province": "",
+              "country": "Netherlands",
+              "institution": "Wrapped Platform",
+              "text": "NFT Marketplace",
+              "list": [
+                "Launched an NFT marketplace platform on Bitrock, reaching a maximum market capitalization of $2 million",
+                "Designed an optimized revenue model that generated monthly revenue of $26,000",
+                "Implemented a user-friendly UI/UX platform using Next.js, Node.js, and GraphQL, listing over 3,000 NFTs and attracting 3,000 unique users",
+                "Developed, audited, and deployed 5 smart contracts using Solidity and Hardhat"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "images/pictures/timeline-place-solidx.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2022, "month": 1 },
+          "dateEnd": { "year": 2022, "month": 5 },
+          "locales": {
+            "en": {
+              "title": "{{Web3 Full Stack}} Developer",
+              "province": "",
+              "country": "Estonia",
+              "institution": "SolidX",
+              "text": "Lending Protocol",
+              "list": [
+                "Launched the SOLIDX ERC20 token on Ethereum Mainnet and Binance Smart Chain, successfully raising $250,000 in funding",
+                "Led the development and deployment of a bridged DeFi platform, achieving $2 million in total value locked (TVL) and generating $10,000 in monthly revenue",
+                "Executed a successful Initial Coin Offering (ICO) to secure capital for project growth and market expansion",
+                "Developed, audited, and deployed 7 smart contracts using Solidity and Hardhat, ensuring security and performance compliance"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "images/pictures/timeline-place-otsea.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2022, "month": 5 },
+          "dateEnd": { "year": 2022, "month": 12 },
+          "locales": {
+            "en": {
+              "title": "{{Web3 Full Stack}} Developer",
+              "province": "",
+              "country": "",
+              "institution": "OTSea",
+              "text": "OTC Trading Platform",
+              "list": [
+                "Developed and maintained a peer-to-peer OTC crypto trading platform that processed over $4 million in trading volume and nearly 1,000 unique orders during its 6-month beta phase",
+                "Engineered and deployed smart contracts on Ethereum, Base, and Blast networks to enable multi-chain trading and seamless wallet-to-wallet transactions",
+                "Implemented advanced platform features including Crowd-Fill (used in 95% of beta orders), Auto-Match hybrid order book, and ARB Bot Protection to enhance trading efficiency and security",
+                "Built and integrated Mini-Markets (embeddable iFrame widgets) and a Telegram Mini-Bot, expanding platform accessibility and supporting over 100 official project partnerships",
+                "Designed and optimized the $OTSEA token contract with a fixed supply of 100 million tokens and a dynamic fee structure, reducing seller fees to 0.3% for holders of 50,000+ tokens",
+                "Launched and managed a staking protocol distributing ETH rewards in 7-day waves, increasing user engagement and platform retention"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "images/pictures/timeline-place-omega.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2023, "month": 1 },
+          "dateEnd": { "year": 2024, "month": 8 },
+          "locales": {
+            "en": {
+              "title": "{{Lead}} Developer",
+              "province": "Orlando, FL",
+              "country": "US",
+              "institution": "Hope and Kindness Partners, LLC & OmegaPoint Partners, LLC",
+              "text": "Hope & Kindness AI/Blockchain Platform",
+              "list": [
+                "Led 10 developers across three specialized teams (AI, Blockchain, Web), delivering a unified AI/blockchain platform serving over 50,000 users",
+                "Designed and implemented the full system architecture, integrating 7 AI modules and 3 blockchain components for seamless interoperability",
+                "Established DevOps pipelines with 98% deployment success rate, managing over 200 automated builds and cloud deployments",
+                "Coordinated cross-team workflows, achieving 100% on-time delivery for 12 major project milestones",
+                "Produced 150+ pages of technical documentation and conducted 10 training sessions for knowledge transfer and maintenance"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 7,
+          "img": "images/pictures/timeline-place-lhqv.png",
+          "faIcon": "fa-brands fa-apple",
+          "faIconColors": { "bg": "#111", "fill": "#EEE" },
+          "dateStart": { "year": 2024, "month": 9 },
+          "dateEnd": { "year": 2024, "month": 12 },
+          "locales": {
+            "en": {
+              "title": "{{Lead Web3}} Developer",
+              "province": "New York, NY",
+              "country": "US",
+              "institution": "LHQV",
+              "text": "LHQV ICO",
+              "list": [
+                "Collaborated with a renowned international architect holding 3 PhDs, including one from MIT, and an award-winning business school professor with experience at 8 European universities",
+                "Directed a cross-functional team of over 10 developers and compliance specialists to build a scalable token sale platform with integrated KYC/AML, supporting more than 5 payment options and real-time investor dashboards",
+                "Architected and deployed 4 secure smart contracts on the Polygon network, enabling the issuance and management of over 8 million IP tokens and achieving a 99.9% smart contract audit pass rate",
+                "Enabled seamless post-ICO token distribution and secondary market trading, facilitating over $500,000 in daily trading volume within the first month"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 8,
+          "img": "images/pictures/timeline-place-dokdosh.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2023, "month": 2 },
+          "dateEnd": { "year": 2024, "month": 1 },
+          "locales": {
+            "en": {
+              "title": "{{Frontend}} Developer",
+              "province": "New York, NY",
+              "country": "US",
+              "institution": "Dokdosh",
+              "text": "Company Websites, Solar Card, BrighterVPN, tymt, Solar Desktop Wallet and Solar Mobile Wallet",
+              "list": [
+                "Used 5+ frameworks (React, Next.js, Ionic, Tauri, Electron) to build and maintain user interfaces from 30+ Figma prototypes",
+                "Cooperated with 2 Figma designers from Upwork, delivering over 50 pixel-perfect, responsive screens",
+                "Optimized site structure and metadata, increasing organic traffic by 35% and improving page load speed by 40%",
+                "Conducted monthly SEO audits and implemented best practices, resulting in a 25% boost in accessibility scores",
+                "Enhanced user engagement by 20% and reduced average response time by 60% through AI-driven support",
+                "Collaborated with backend teams to integrate 3 AI chat solutions, ensuring seamless real-time data exchange"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 9,
+          "img": "images/pictures/portfolio-project-solarcard.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2024, "month": 1 },
+          "dateEnd": { "year": 2025, "month": 11 },
+          "locales": {
+            "en": {
+              "title": "{{CTO}}",
+              "province": "New York, NY",
+              "country": "US",
+              "institution": "Solar Enterprises",
+              "text": "tymt - Web3 Game Launcher",
+              "list": [
+                "Directed mixed teams of contractors and full-time engineers to develop and enhance a scalable game launcher, improving employee retention by 87% through streamlined processes and collaboration tools",
+                "Established a bi-weekly agile release cycle, consistently achieving 90%+ user satisfaction based on analytics and social media feedback",
+                "Designed and executed technical strategies for both existing and new product launches, leveraging cloud solutions and microservices to drive a 68% increase in annual consumer memberships",
+                "Integrated support for 9 blockchains—including 6 EVM-compatible networks, Bitcoin, Solana, and Solar—enabling seamless multi-chain functionality within the platform"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 10,
+          "img": "images/pictures/timeline-place-pumpfun.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2025, "month": 2 },
+          "dateEnd": { "now": true },
+          "locales": {
+            "en": {
+              "title": "{{Crypto}} Trader",
+              "province": "",
+              "country": "",
+              "institution": "Self-Employed",
+              "text": "Solana Pumpfun Memecoin Sniper",
+              "list": [
+                "Developed and deployed custom sniping bots for Solana's Pumpfun platform, enabling sub-second token acquisition on new memecoin launches",
+                "Built automated trading strategies using Solana Web3.js and Anchor framework to monitor, analyze, and execute trades on newly deployed tokens",
+                "Implemented real-time on-chain data analysis to identify high-potential memecoins based on liquidity, holder distribution, and social signals",
+                "Achieved consistent profits through strategic entry/exit timing and risk management across volatile memecoin markets",
+                "Utilized Jupiter aggregator and Raydium DEX integrations for optimal swap routing and minimal slippage"
+              ],
+              "tags": []
+            }
+          }
+        },
+        {
+          "id": 11,
+          "img": "images/pictures/timeline-place-bittensor.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "fill": "" },
+          "dateStart": { "year": 2025, "month": 9 },
+          "dateEnd": { "now": true },
+          "locales": {
+            "en": {
+              "title": "{{Bittensor}} Miner",
+              "province": "",
+              "country": "",
+              "institution": "Self-Employed",
+              "text": "Bittensor Subnet Mining",
+              "list": [
+                "Operated mining nodes across multiple Bittensor subnets including Eastworld, Precog, Quantum, CliqueAI, and Ridges",
+                "Configured and optimized mining infrastructure for maximum TAO rewards and network participation across diverse subnet architectures",
+                "Monitored subnet performance metrics and adjusted mining strategies to maintain competitive rankings on each network",
+                "Implemented automated monitoring and alerting systems to ensure high uptime and optimal node performance",
+                "Participated in the decentralized machine learning ecosystem, supporting AI model training and inference workloads"
+              ],
+              "tags": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
