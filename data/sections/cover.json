@@ -372,7 +372,8 @@
       "component": "ArticleInfoList",
       "settings": {
         "order_items_by": "id",
-        "order_items_sort": "asc"
+        "order_items_sort": "asc",
+        "cover_images": true
       },
       "locales": {
         "en": { "title": "Favorite {{games}}" },
@@ -382,6 +383,7 @@
       "items": [
         {
           "id": 1,
+          "img": "images/games/ace-combat-5.jpg",
           "faIcon": "fa-solid fa-jet-fighter",
           "faIconColors": { "bg": "", "fill": "" },
           "label": null,
@@ -403,6 +405,29 @@
         },
         {
           "id": 2,
+          "img": "images/games/metal-gear-solid-3.jpg",
+          "faIcon": "fa-solid fa-person-rifle",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Metal Gear Solid 3}}",
+              "text": "Snake Eater: stealth and survival in a 1964 Soviet jungle."
+            },
+            "es": {
+              "title": "{{Metal Gear Solid 3}}",
+              "text": "Snake Eater: sigilo y supervivencia en una jungla soviética de 1964."
+            },
+            "fr": {
+              "title": "{{Metal Gear Solid 3}}",
+              "text": "Snake Eater : infiltration et survie dans une jungle soviétique en 1964."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "images/games/resident-evil-2.jpg",
           "faIcon": "fa-solid fa-biohazard",
           "faIconColors": { "bg": "", "fill": "" },
           "label": null,
@@ -423,7 +448,8 @@
           }
         },
         {
-          "id": 3,
+          "id": 4,
+          "img": "images/games/counter-strike-2.jpg",
           "faIcon": "fa-solid fa-crosshairs",
           "faIconColors": { "bg": "", "fill": "" },
           "label": null,
