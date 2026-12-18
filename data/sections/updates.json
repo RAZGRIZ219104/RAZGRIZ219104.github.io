@@ -167,9 +167,9 @@
       "id": 2,
       "component": "ArticleThread",
       "locales": {
-        "en": { "title": "Quick {{Facts}}" },
-        "es": { "title": "Feed de {{Noticias}}" },
-        "fr": { "title": "Fil d'{{Actualités}}" }
+        "en": { "title": "{{Blogs}}" },
+        "es": { "title": "{{Blogs}}" },
+        "fr": { "title": "{{Blogs}}" }
       },
       "settings": {
         "max_rows_collapse_threshold": 3,
@@ -184,7 +184,8 @@
             "links": [],
             "screenshots": [],
             "screenshotsAspectRatio": "",
-            "youtubeVideo": ""
+            "youtubeVideo": "",
+            "post": "data/blog/launched-my-personal-website.md"
           },
           "locales": {
             "en": {
@@ -192,13 +193,7 @@
               "province": "Sand Island",
               "country": "Osea",
               "institution": "",
-              "text": "I’m excited to announce the launch of my [[personal website]]! 🎉 This platform is a space where I can share my projects, blog posts, and insights into the world of technology and development. It’s been a labor of love, and I can’t wait for you all to explore it. Here are some highlights of what you can find on the site:",
-              "list": [
-                "Portfolio showcasing my projects and contributions",
-                "Blog with articles on technology, coding, and personal experiences",
-                "Contact form for inquiries and collaborations",
-                "Links to my social media profiles and GitHub"
-              ]
+              "text": "I’m excited to announce the launch of my [[personal website]]! 🎉 This platform is a space where I can share my projects, blog posts, and insights into the world of technology and development."
             }
           }
         }
