@@ -225,7 +225,7 @@
               "images/pictures/awards-dokdosh-18.jpg",
               "images/pictures/awards-dokdosh-19.jpg"
             ],
-            "screenshotsAspectRatio": "16:9",
+            "screenshotsAspectRatio": "auto",
             "youtubeVideo": ""
           },
           "locales": {
