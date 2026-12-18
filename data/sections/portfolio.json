@@ -279,6 +279,7 @@
               "images/pictures/screenshot-solarmobile-5.png"
             ],
             "screenshotsAspectRatio": "auto",
+            "screenshotsSpacing": 0,
             "youtubeVideo": ""
           },
           "locales": {
