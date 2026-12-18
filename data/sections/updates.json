@@ -179,7 +179,7 @@
       "items": [
         {
           "id": 8,
-          "date": { "year": 2026, "month": 12, "day": 18 },
+          "date": { "year": 2026, "month": 2 },
           "preview": {
             "links": [],
             "screenshots": [],
@@ -210,8 +210,8 @@
           "locales": {
             "en": {
               "title": "Launched my {{personal website!}}",
-              "province": "Sand Island",
-              "country": "Osea",
+              "province": "Los Angeles",
+              "country": "US",
               "institution": "",
               "text": "I’m excited to announce the launch of my [[personal website]]! 🎉 This platform is a space where I can share my projects, blog posts, and insights into the world of technology and development."
             }

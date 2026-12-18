@@ -35,7 +35,7 @@
       "items": [
         {
           "id": 1,
-          "label": "Sand Island, Osea",
+          "label": "Los Angeles, US",
           "link": { "href": "", "tooltipString": "" },
           "faIcon": "pi pi-map-marker"
         },
@@ -74,13 +74,46 @@
           "faIconColors": { "bg": "", "fill": "" },
           "locales": {
             "en": {
-              "text": "<p>I’m a {{Senior Full Stack / Web3}} developer with [[nearly a decade]] of experience, specializing in full stack development with some blockchain work as well. I also have hands-on experience with C++, C#, Rust and Python in production environments.</p><p>This diverse background gives me the flexibility to adapt to a wide range of project needs, whether it's building scalable APIs, optimizing system performance, or contributing to full-stack solutions.</p><p>I look forward to collaborating [[with you!]]</p>"
+              "text": "<p>I’m a {{Senior Full Stack / Web3}} developer with [[nearly a decade]] of experience. Today I stand [[where AI meets blockchain]]: from multi-chain wallets, smart contracts and Web3 games to an AI/blockchain platform and Bittensor subnet mining, where machine learning runs on a decentralized network.</p><p>Along the way I’ve worked as a frontend developer, lead developer and CTO, with hands-on production experience in C++, C#, Rust and Python. That range lets me adapt to whatever a project needs, whether it’s building scalable APIs, optimizing system performance, or shipping full-stack products.</p><p>I look forward to collaborating [[with you!]]</p>"
             },
             "es": {
-              "text": "<p>Soy un desarrollador de {{PHP}} con [[más de una década]] de experiencia, especializado en desarrollo backend y con algo de experiencia en frontend. También tengo experiencia práctica en entornos de producción con C++, C#, Go y Python.</p><p>Este variado historial me permite adaptarme a una amplia gama de necesidades de proyectos, ya sea construyendo APIs escalables, optimizando el rendimiento de sistemas o contribuyendo a soluciones full-stack.</p><p>¡Espero con interés colaborar [[contigo!]]</p>"
+              "text": "<p>Soy un desarrollador {{Senior Full Stack / Web3}} con [[casi una década]] de experiencia. Hoy estoy [[donde la IA se une al blockchain]]: desde wallets multicadena, contratos inteligentes y juegos Web3 hasta una plataforma de IA/blockchain y la minería de subredes de Bittensor, donde el aprendizaje automático funciona sobre una red descentralizada.</p><p>En el camino he trabajado como desarrollador frontend, desarrollador líder y CTO, con experiencia práctica en producción con C++, C#, Rust y Python. Esa variedad me permite adaptarme a lo que necesite cada proyecto, ya sea construir APIs escalables, optimizar el rendimiento de sistemas o lanzar productos full-stack.</p><p>¡Espero con interés colaborar [[contigo!]]</p>"
             },
             "fr": {
-              "text": "<p>Je suis développeur {{PHP}} avec [[plus d'une décennie]] d'expérience, spécialisé dans le développement backend avec un peu de travail en frontend également. J'ai aussi de l'expérience en production avec les technologies C++, C#, Go et Python.</p><p>Ce parcours diversifié me permet de m'adapter à une large gamme de besoins de projets, qu'il s'agisse de créer des API évolutives, d'améliorer les performances système ou de participer à des solutions full-stack.</p><p>Je suis impatient de collaborer [[avec vous !]]</p>"
+              "text": "<p>Je suis développeur {{Senior Full Stack / Web3}} avec [[près de dix ans]] d'expérience. Aujourd'hui, je me situe [[là où l'IA rencontre la blockchain]] : des wallets multi-chaînes, smart contracts et jeux Web3 jusqu'à une plateforme IA/blockchain et le minage de sous-réseaux Bittensor, où l'apprentissage automatique tourne sur un réseau décentralisé.</p><p>En chemin, j'ai été développeur frontend, lead developer et CTO, avec une expérience en production en C++, C#, Rust et Python. Cette polyvalence me permet de m'adapter aux besoins de chaque projet, qu'il s'agisse de créer des API évolutives, d'améliorer les performances système ou de livrer des produits full-stack.</p><p>Je suis impatient de collaborer [[avec vous !]]</p>"
+            }
+          }
+        }
+      ]
+    },
+
+    {
+      "id": 5,
+      "component": "ArticleText",
+      "locales": {
+        "en": { "title": "Why the callsign {{RAZGRIZ}}?" },
+        "es": { "title": "¿Por qué el indicativo {{RAZGRIZ}}?" },
+        "fr": { "title": "Pourquoi l'indicatif {{RAZGRIZ}} ?" }
+      },
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-jet-fighter",
+          "faIconColors": { "bg": "", "fill": "" },
+          "locales": {
+            "en": {
+              "text": "<p>[[Ace Combat 5: Squadron Leader]] was the first PS2 game I ever played. My dad bought it for me when I was a kid, and I fell in love with it.</p><p>In the game, your squadron becomes known as the [[Razgriz]], the demons of an old Belkan legend. That name has stayed with me ever since, so when I needed a callsign of my own, it had to be {{RAZGRIZ}}.</p><p>Today I keep seeing articles calling Ace Combat 5 the best game of the PS2 era, and I’m not surprised one bit.</p>"
+            },
+            "es": {
+              "text": "<p>[[Ace Combat 5: Squadron Leader]] fue el primer juego de PS2 que jugué. Mi papá me lo compró cuando era niño y me enamoré de él.</p><p>En el juego, tu escuadrón acaba siendo conocido como los [[Razgriz]], los demonios de una antigua leyenda belkana. Ese nombre me acompaña desde entonces, así que cuando necesité un indicativo propio, tenía que ser {{RAZGRIZ}}.</p><p>Hoy sigo viendo artículos que llaman a Ace Combat 5 el mejor juego de la era de PS2, y no me sorprende en absoluto.</p>"
+            },
+            "fr": {
+              "text": "<p>[[Ace Combat 5: Squadron Leader]] a été le premier jeu PS2 auquel j'ai joué. Mon père me l'a acheté quand j'étais enfant, et j'en suis tombé amoureux.</p><p>Dans le jeu, votre escadrille finit par être connue sous le nom de [[Razgriz]], les démons d'une vieille légende bélkane. Ce nom ne m'a plus jamais quitté, alors quand il m'a fallu un indicatif, ce ne pouvait être que {{RAZGRIZ}}.</p><p>Aujourd'hui, je vois encore des articles qui qualifient Ace Combat 5 de meilleur jeu de l'ère PS2, et cela ne me surprend pas du tout.</p>"
             }
           }
         }
@@ -328,6 +361,85 @@
             "fr": {
               "title": "Jouer de la {{batterie}}",
               "text": "Explorer différents genres et améliorer mes compétences."
+            }
+          }
+        }
+      ]
+    },
+
+    {
+      "id": 6,
+      "component": "ArticleInfoList",
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "locales": {
+        "en": { "title": "Favorite {{games}}" },
+        "es": { "title": "Juegos {{favoritos}}" },
+        "fr": { "title": "Jeux {{préférés}}" }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-jet-fighter",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Ace Combat 5}}",
+              "text": "The first PS2 game I ever played, and where my callsign comes from."
+            },
+            "es": {
+              "title": "{{Ace Combat 5}}",
+              "text": "El primer juego de PS2 que jugué y el origen de mi indicativo."
+            },
+            "fr": {
+              "title": "{{Ace Combat 5}}",
+              "text": "Le premier jeu PS2 auquel j'ai joué, et l'origine de mon indicatif."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-biohazard",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Resident Evil 2}}",
+              "text": "Survival horror in Raccoon City."
+            },
+            "es": {
+              "title": "{{Resident Evil 2}}",
+              "text": "Survival horror en Raccoon City."
+            },
+            "fr": {
+              "title": "{{Resident Evil 2}}",
+              "text": "Survival horror à Raccoon City."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-crosshairs",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Counter-Strike 2}}",
+              "text": "Competitive 5v5 tactical shooter."
+            },
+            "es": {
+              "title": "{{Counter-Strike 2}}",
+              "text": "Shooter táctico competitivo 5v5."
+            },
+            "fr": {
+              "title": "{{Counter-Strike 2}}",
+              "text": "Jeu de tir tactique compétitif en 5v5."
             }
           }
         }
