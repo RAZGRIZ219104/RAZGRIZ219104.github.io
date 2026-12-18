@@ -102,7 +102,7 @@
       "items": [
         {
           "id": 1,
-          "img": "",
+          "img": "images/pictures/razgriz-emblem.png",
           "faIcon": "fa-solid fa-jet-fighter",
           "faIconColors": { "bg": "", "fill": "" },
           "locales": {
