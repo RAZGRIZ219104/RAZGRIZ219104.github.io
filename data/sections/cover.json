@@ -405,6 +405,28 @@
         },
         {
           "id": 2,
+          "img": "images/games/ace-combat-8.jpg",
+          "faIcon": "fa-solid fa-jet-fighter",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Ace Combat 8}}",
+              "text": "Wings of Theve: aerial combat in the series that gave me my callsign."
+            },
+            "es": {
+              "title": "{{Ace Combat 8}}",
+              "text": "Wings of Theve: combate aéreo en la saga que me dio mi indicativo."
+            },
+            "fr": {
+              "title": "{{Ace Combat 8}}",
+              "text": "Wings of Theve : combat aérien dans la série qui m'a donné mon indicatif."
+            }
+          }
+        },
+        {
+          "id": 3,
           "img": "images/games/metal-gear-solid-3.jpg",
           "faIcon": "fa-solid fa-person-rifle",
           "faIconColors": { "bg": "", "fill": "" },
@@ -426,7 +448,7 @@
           }
         },
         {
-          "id": 3,
+          "id": 4,
           "img": "images/games/resident-evil-2.jpg",
           "faIcon": "fa-solid fa-biohazard",
           "faIconColors": { "bg": "", "fill": "" },
@@ -448,7 +470,7 @@
           }
         },
         {
-          "id": 4,
+          "id": 5,
           "img": "images/games/counter-strike-2.jpg",
           "faIcon": "fa-solid fa-crosshairs",
           "faIconColors": { "bg": "", "fill": "" },
@@ -466,6 +488,28 @@
             "fr": {
               "title": "{{Counter-Strike 2}}",
               "text": "Jeu de tir tactique compétitif en 5v5."
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "images/games/call-of-duty-modern-warfare-4.jpg",
+          "faIcon": "fa-solid fa-person-military-rifle",
+          "faIconColors": { "bg": "", "fill": "" },
+          "label": null,
+          "link": { "href": null, "tooltipString": null },
+          "locales": {
+            "en": {
+              "title": "{{Call of Duty: Modern Warfare 4}}",
+              "text": "War erupts on the Korean Peninsula."
+            },
+            "es": {
+              "title": "{{Call of Duty: Modern Warfare 4}}",
+              "text": "La guerra estalla en la península de Corea."
+            },
+            "fr": {
+              "title": "{{Call of Duty: Modern Warfare 4}}",
+              "text": "La guerre éclate dans la péninsule coréenne."
             }
           }
         }
