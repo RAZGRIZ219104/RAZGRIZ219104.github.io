@@ -85,7 +85,7 @@
               "images/pictures/screenshot-tymt-20.png",
               "images/pictures/screenshot-tymt-21.png"
             ],
-            "screenshotsAspectRatio": "16:9",
+            "screenshotsAspectRatio": "auto",
             "youtubeVideo": "https://www.youtube.com/watch?v=Q6KL6rrbmNg"
           },
           "locales": {
@@ -136,7 +136,7 @@
               "images/pictures/screenshot-solarcard-2.png",
               "images/pictures/screenshot-solarcard-3.png"
             ],
-            "screenshotsAspectRatio": "9:16",
+            "screenshotsAspectRatio": "auto",
             "youtubeVideo": "https://www.youtube.com/watch?v=TjjPesMEqro"
           },
           "locales": {
@@ -245,7 +245,7 @@
               "images/pictures/screenshot-solarwallet-5.png",
               "images/pictures/screenshot-solarwallet-6.png"
             ],
-            "screenshotsAspectRatio": "16:9",
+            "screenshotsAspectRatio": "auto",
             "youtubeVideo": "https://www.youtube.com/watch?v=W4qAOb50Pcw"
           },
           "locales": {
@@ -278,7 +278,7 @@
               "images/pictures/screenshot-solarmobile-4.png",
               "images/pictures/screenshot-solarmobile-5.png"
             ],
-            "screenshotsAspectRatio": "9:16",
+            "screenshotsAspectRatio": "auto",
             "youtubeVideo": ""
           },
           "locales": {
