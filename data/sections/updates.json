@@ -178,6 +178,26 @@
       },
       "items": [
         {
+          "id": 8,
+          "date": { "year": 2026, "month": 12, "day": 18 },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": "",
+            "post": "data/blog/the-ai-fired-me.md"
+          },
+          "locales": {
+            "en": {
+              "title": "The AI Fired Me. So I Built a Bot That Earns {{$10k a Month}} While I Sleep.",
+              "province": "",
+              "country": "",
+              "institution": "",
+              "text": "For five years, I was the ghost in the machine. I was a remote Web3 full-stack developer, the kind of engineer who turns chaotic whiteboard scribbles into functional reality."
+            }
+          }
+        },
+        {
           "id": 5,
           "date": { "year": 2024, "month": 1 },
           "preview": {
