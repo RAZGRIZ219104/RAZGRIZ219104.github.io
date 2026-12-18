@@ -457,15 +457,15 @@
           "locales": {
             "en": {
               "title": "{{Resident Evil 2}}",
-              "text": "Survival horror in Raccoon City."
+              "text": "The 2019 remake: survival horror in Raccoon City."
             },
             "es": {
               "title": "{{Resident Evil 2}}",
-              "text": "Survival horror en Raccoon City."
+              "text": "El remake de 2019: survival horror en Raccoon City."
             },
             "fr": {
               "title": "{{Resident Evil 2}}",
-              "text": "Survival horror à Raccoon City."
+              "text": "Le remake de 2019 : survival horror à Raccoon City."
             }
           }
         },
@@ -501,15 +501,15 @@
           "locales": {
             "en": {
               "title": "{{Call of Duty: Modern Warfare 4}}",
-              "text": "War erupts on the Korean Peninsula."
+              "text": "War erupts on the peninsula."
             },
             "es": {
               "title": "{{Call of Duty: Modern Warfare 4}}",
-              "text": "La guerra estalla en la península de Corea."
+              "text": "La guerra estalla en la península."
             },
             "fr": {
               "title": "{{Call of Duty: Modern Warfare 4}}",
-              "text": "La guerre éclate dans la péninsule coréenne."
+              "text": "La guerre éclate sur la péninsule."
             }
           }
         }
